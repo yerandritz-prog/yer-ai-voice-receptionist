@@ -1,0 +1,6 @@
+node_modules/
+.env
+public/audio/*.mp3
+logs/calls.json
+*.log
+.DS_Store
